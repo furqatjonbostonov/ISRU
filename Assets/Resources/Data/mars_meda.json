@@ -1,0 +1,16 @@
+{
+  "siteName": "Jezero Crater (18.38°N, 77.58°E)",
+  "missionSource": "NASA Mars 2020 Perseverance / MEDA Weather Station",
+  "gravityEarthRatio": 0.38,
+  "solDuration": "24h 39m",
+  "oneWayCommDelayMinutes": 12,
+  "solWeather": [
+    { "sol": 1, "tempMinC": -78, "tempMaxC": -18, "pressurePa": 735, "dustOpacity": 0.35, "conditionEn": "Clear Martian Morning", "conditionUz": "Ochiq Mars tongi" },
+    { "sol": 2, "tempMinC": -81, "tempMaxC": -22, "pressurePa": 728, "dustOpacity": 0.55, "conditionEn": "Breezy Dust Haze", "conditionUz": "Shabada va changli havo" },
+    { "sol": 3, "tempMinC": -84, "tempMaxC": -28, "pressurePa": 715, "dustOpacity": 0.85, "conditionEn": "Regional Dust Storm", "conditionUz": "Kuchli chang bo'roni" },
+    { "sol": 4, "tempMinC": -80, "tempMaxC": -19, "pressurePa": 730, "dustOpacity": 0.45, "conditionEn": "Clearing Skies", "conditionUz": "Chang tarqalmoqda" },
+    { "sol": 5, "tempMinC": -83, "tempMaxC": -24, "pressurePa": 722, "dustOpacity": 0.65, "conditionEn": "High Solar Radiation", "conditionUz": "Yuqori quyosh radiatsiyasi" },
+    { "sol": 6, "tempMinC": -85, "tempMaxC": -30, "pressurePa": 710, "dustOpacity": 0.90, "conditionEn": "Heavy Dust & Cold Snap", "conditionUz": "Qattiq sovuq va chang bo'roni" },
+    { "sol": 7, "tempMinC": -77, "tempMaxC": -15, "pressurePa": 740, "dustOpacity": 0.30, "conditionEn": "Final Sol Window", "conditionUz": "So'nggi Sol — ochiq osmon" }
+  ]
+}

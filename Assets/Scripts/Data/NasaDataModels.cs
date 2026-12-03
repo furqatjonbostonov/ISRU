@@ -1,7 +1,7 @@
 using System;
 using System.Collections.Generic;
 
-namespace OutpostBalance.Data
+namespace MarsOutpost.Data
 {
     [Serializable]
     public class DonkiEvent
@@ -24,14 +24,13 @@ namespace OutpostBalance.Data
         public List<DonkiEvent> events = new List<DonkiEvent>();
     }
 
-    // Matches NASA DONKI FLR API JSON array items when wrapped for JsonUtility
     [Serializable]
     public class LiveDonkiFlrItem
     {
         public string flrID;
-        public string classType;
-        public string peakTime;
         public string beginTime;
+        public string peakTime;
+        public string classType;
         public int activeRegionNum;
     }
 
@@ -70,5 +69,28 @@ namespace OutpostBalance.Data
     public class GlossaryWrapper
     {
         public List<GlossaryTerm> terms = new List<GlossaryTerm>();
+    }
+
+    [Serializable]
+    public class MarsSolWeather
+    {
+        public int sol;
+        public int tempMinC;
+        public int tempMaxC;
+        public int pressurePa;
+        public float dustOpacity;
+        public string conditionEn;
+        public string conditionUz;
+    }
+
+    [Serializable]
+    public class MarsMedaDataset
+    {
+        public string siteName;
+        public string missionSource;
+        public float gravityEarthRatio;
+        public string solDuration;
+        public int oneWayCommDelayMinutes;
+        public List<MarsSolWeather> solWeather = new List<MarsSolWeather>();
     }
 }

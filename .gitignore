@@ -42,3 +42,9 @@ sysinfo.txt
 *.unitypackage
 *.app
 crashlytics-build.properties
+
+# Local presentation & export bundles (keep Unity Assets/StreamingAssets intact)
+/*.zip
+/*.pptx
+/*.mp4
+ISRU_5_Slayd_Rasmlar/

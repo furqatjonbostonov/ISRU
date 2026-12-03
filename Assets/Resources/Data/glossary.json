@@ -2,28 +2,38 @@
   "terms": [
     {
       "term": "Sol",
-      "descEn": "One full day on Mars (24 hours and 39 minutes — just a bit longer than an Earth day!).",
-      "descUz": "Marsdagi bir to'liq kun (24 soat 39 daqiqa — Yer kunidan biroz uzunroq!)."
+      "descEn": "One full day on Mars: 24 hours and 39 minutes — just 39 minutes longer than an Earth day!",
+      "descUz": "Marsdagi bir to'liq kun: 24 soat 39 daqiqa — Yer kunidan atigi 39 daqiqa uzunroq!"
     },
     {
       "term": "Solar Flare / CME",
-      "descEn": "A giant burst of energy and particles from the Sun. Outside Earth, it can hurt astronauts and electronics!",
-      "descUz": "Quyoshdan otiladigan ulkan energiya va zarrachalar oqimi. Yerdan tashqarida astronavtlarga xavf soladi!"
+      "descEn": "A giant explosion of energy and space particles from the Sun tracked by NASA DONKI. On Mars, it raises dangerous radiation!",
+      "descUz": "NASA DONKI kuzatadigan Quyoshdagi ulkan energiya portlashi. Marsda u xavfli radiatsiyani oshiradi!"
     },
     {
       "term": "Radiation Shielding",
-      "descEn": "Heavy walls (water tanks, plastic, or Moon/Mars dirt) or magnetic fields that block dangerous space rays.",
-      "descUz": "Xavfli kosmik nurlarni to'suvchi himoya devorlari (suv baklari, plastik, Oy/Mars tuprog'i) yoki magnit qalqon."
+      "descEn": "Mars has no thick air or strong magnetic field like Earth. Water walls, energy shields, and Mars dirt (regolith) block space rays!",
+      "descUz": "Marsda Yerdagidek qalin havo va magnit qalqon yo'q. Suv devorlari, energiya gumbazi va Mars tuprog'i (regolit) nurlarni to'sadi!"
+    },
+    {
+      "term": "Regolith",
+      "descEn": "Loose red dust and crushed rock covering Mars. Astronauts can stack it over habitats as a natural radiation shield!",
+      "descUz": "Mars yuzasini qoplagan qizil chang va mayda toshlar. Astronavtlar undan uy atrofida radiatsiyaga qarshi tabiiy devor quradi!"
     },
     {
       "term": "Light-Speed Delay",
-      "descEn": "Radio messages travel at light speed: Moon takes 1.3s, Mars takes ~12 minutes—so you cannot wait for Earth!",
-      "descUz": "Radio signal yorug'lik tezligida uchadi: Oygacha 1.3s, Marsgacha ~12 daqiqa — favqulodda holatda Yerni kutib bo'lmaydi!"
+      "descEn": "Radio signals travel at light speed, taking ~12 minutes one way between Earth and Mars. In an emergency, astronauts must decide alone!",
+      "descUz": "Radio signallar yorug'lik tezligida Yer va Mars orasida ~12 daqiqa uchadi. Favqulodda holatda ekipaj mustaqil qaror qabul qiladi!"
     },
     {
       "term": "Hydroponics",
-      "descEn": "Growing plants using water and nutrients instead of soil—just like NASA's Veggie garden on the Space Station.",
-      "descUz": "O'simliklarni tuproqsiz, suv va ozuqa eritmasida o'stirish — Xalqaro Kosmik Stansiyadagi NASA Veggie bog'i kabi."
+      "descEn": "Growing fresh plants in water and nutrients without soil — tested in NASA's Veggie garden (OSDR OSD-120)!",
+      "descUz": "O'simliklarni tuproqsiz, suv va ozuqa eritmasida o'stirish — NASA Veggie bog'ida (OSDR OSD-120) sinalgan!"
+    },
+    {
+      "term": "Jezero Crater",
+      "descEn": "An ancient Mars lakebed explored by NASA's Perseverance rover, containing clays, rocks, and clues about past water.",
+      "descUz": "NASA Perseverance roveri o'rganayotgan qadimgi Mars ko'li o'rni — qadimgi suv izlari va qoyalarga boy!"
     }
   ]
 }
